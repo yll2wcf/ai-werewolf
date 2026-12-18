@@ -1,0 +1,21 @@
+{
+  "name": "@ww/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --clear-screen=false src/main.ts",
+    "start": "tsx src/main.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.0.0",
+    "@fastify/static": "^9.0.0",
+    "@fastify/websocket": "^11.0.0",
+    "@ww/ai": "*",
+    "@ww/director": "*",
+    "@ww/engine": "*",
+    "@ww/shared": "*",
+    "fastify": "^5.12.0"
+  }
+}

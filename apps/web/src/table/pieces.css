@@ -1,0 +1,15 @@
+.model-badge { display: inline-flex; align-items: center; gap: .38em; max-width: 100%; min-width: 0; overflow: hidden; white-space: nowrap; color: color-mix(in srgb,var(--model),white 20%); background: color-mix(in srgb,var(--model) 12%,#171827); border: 1px solid color-mix(in srgb,var(--model) 54%,transparent); padding: .02em .47em .1em; border-radius: 3px; font-family: var(--heading); font-size: .92em; line-height: 1.35; }
+.model-badge i { width: .38em; height: .38em; flex: none; background: var(--model); border-radius: 50%; }
+.role-mark { flex: none; display: inline-grid; place-items: center; width: 1.57em; height: 1.57em; border: 1px solid color-mix(in srgb,var(--role),white 18%); border-radius: 4px; background: color-mix(in srgb,var(--role) 34%,#151825); color: color-mix(in srgb,var(--role),white 56%); font: 600 1em var(--heading); }
+.role-card-frame { position: relative; width: 100%; aspect-ratio: 2 / 3; perspective: 840px; }
+.role-card-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; backface-visibility: hidden; filter: drop-shadow(0 8px 26px #0008); }
+.sound-wave { height: 45px; display: flex; align-items: center; justify-content: center; gap: 5px; }
+.sound-wave i { height: var(--bar); width: 3px; border-radius: 4px; background: linear-gradient(#f8d99b,#c58d43); box-shadow: 0 0 8px #b77f52a0; transform: scaleY(.27); }
+.sound-wave[data-active="true"] i { animation: sound-breath .62s calc(var(--i) * -.067s) infinite alternate ease-in-out; }
+@keyframes sound-breath { to { transform: scaleY(.95); } }
+.target-portrait { display: grid; justify-items: center; gap: 8px; color: #edddbf; font: 21px var(--heading); white-space: nowrap; }
+.target-photo { position: relative; width: var(--target-size,112px); aspect-ratio: 1; padding: 3px; border: 1px solid #e6b9729c; border-radius: 50%; background: #211a26; box-shadow: 0 0 32px #dba96539; }
+.target-photo img { border-radius: 50%; aspect-ratio: 1; object-fit: cover; width: 100%; }
+.target-portrait[data-dead="true"] .target-photo img { filter: grayscale(1) brightness(.67); }
+.target-portrait[data-dead="true"] .target-photo::after { content: ""; position: absolute; width: 83%; height: 2px; background: #d06c64; left: 10%; top: 52%; transform: rotate(-29deg); box-shadow: 0 5px 0 -0.2px #a9504caa; }
+.raised-hand { position: absolute; right: -2px; bottom: 0; width: 25px; height: 25px; padding: 4px; border: 1px solid #e4b66a; border-radius: 50%; background: #342431; color: #f6cf87; }

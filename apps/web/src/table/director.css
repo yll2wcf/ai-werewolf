@@ -1,0 +1,58 @@
+.commentary-slot { position: absolute; z-index: 5; pointer-events: none; }
+.commentary-stage { left: 486px; right: 486px; bottom: 92px; }
+/* 回放时底部有进度条（标记点最多叠三层，顶端离底边约 121px），解说条要让到它上面。 */
+.table-window:has(.replay-rail) .commentary-stage { bottom: 132px; }
+.speech-text-grid { position: relative; }
+.commentary-speech { left: 0; right: 0; top: calc(100% + 10px); }
+.commentary-bar {
+  --glass: #121727f4;
+  display: grid; grid-template-columns: 53px auto minmax(0, 1fr); align-items: center; gap: 12px;
+  min-height: 72px; padding: 9px 15px; box-shadow: 0 9px 26px #080a16a9;
+}
+.commentary-bar > img { width: 53px; height: 53px; object-fit: cover; border: 1px solid var(--gold); border-radius: 50%; }
+.commentary-bar[data-speaking="true"] > img { animation: commentator-glow 1.8s ease-in-out infinite; }
+@keyframes commentator-glow { 50% { box-shadow: 0 0 0 4px #d4a94a38, 0 0 19px #f2b86664; } }
+.commentary-bar > strong { color: #f0c88d; font: 22px var(--heading); white-space: nowrap; padding-right: 13px; border-right: 1px solid var(--line); }
+.commentary-text { color: var(--paper); font: 21px/1.42 var(--body); overflow-wrap: anywhere; }
+.commentary-text span { color: #c2b297; }
+.commentary-text span[data-current="true"] { color: #ffe7b5; }
+.highlight-track { position: absolute; inset: 0 7px; pointer-events: none; }
+.seek-track .highlight-point {
+  width: 10px; height: 10px; border-radius: 50%; top: calc(-13px - var(--dot-lane) * 15px); background: #d2ab70;
+  border: 1px solid #241c2c; pointer-events: auto;
+}
+.seek-track .highlight-point[data-strong="true"] { width: 14px; height: 14px; top: calc(-15px - var(--dot-lane) * 15px); background: #ffe098; box-shadow: 0 0 7px #f2b866a0; }
+.seek-track .highlight-point:hover, .seek-track .highlight-point:focus-visible { z-index: 1; outline: 2px solid var(--amber); }
+.replay-rail:has(.highlight-point) { padding-top: calc(17px + (var(--dot-lanes) - 1) * 15px); }
+.drawer-highlights { display: flex; flex-direction: column; max-height: calc(100% - 216px); }
+.drawer-highlights .highlight-list { flex: 1 1 auto; overflow: auto; min-height: 72px; margin: 3px 0 13px; display: grid; align-content: start; gap: 6px; }
+.highlight-row {
+  display: grid; gap: 3px; min-width: 0; padding: 8px 10px; text-align: left; border-radius: 4px;
+  border: 1px solid var(--line); background: #1b2032;
+}
+.highlight-row:hover, .highlight-row[aria-current="true"] { border-color: #d9ae6b; background: #30283a; }
+.highlight-row strong { font: 23px var(--heading); color: var(--paper); }
+.highlight-meta, .highlight-stars, .highlight-avatars, .highlight-avatars > span, .highlight-export h3 { display: flex; align-items: center; gap: 5px; }
+.highlight-meta { gap: 12px; color: var(--muted); font-size: 14px; }
+.highlight-meta time { color: var(--paper); font-variant-numeric: tabular-nums; }
+.highlight-stars { color: var(--amber); gap: 2px; white-space: nowrap; }
+.highlight-kind { margin-left: auto; }
+.highlight-detail { color: #d7cab1; font-size: 16px; overflow-wrap: anywhere; }
+.highlight-avatars { gap: 6px; color: var(--muted); }
+.highlight-avatars img { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); }
+.highlight-export { border-top: 1px solid var(--line); padding-top: 9px; display: grid; gap: 8px; }
+.highlight-export h3 { font-size: 23px; color: #f4d49c; }
+.export-formats { display: grid; gap: 6px; }
+.export-formats > div { display: grid; grid-template-columns: 119px minmax(0,1fr); align-items: center; gap: 7px; }
+.export-formats small { color: var(--muted); font-size: 13px; }
+.settlement-highlights {
+  display: flex; justify-content: center; flex-wrap: wrap; align-items: center; gap: 6px;
+  margin-top: 10px; color: #f3d198;
+}
+.settlement-highlights h3 { font-size: 19px; margin-right: 4px; }
+.settlement-highlight {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 30px; padding: 3px 8px;
+  border: 1px solid var(--line); border-radius: 4px; background: #242034cf; font: 17px var(--heading);
+}
+.settlement-highlight > span:last-child { min-width: 0; overflow-wrap: anywhere; }
+.over-scene:has(.settlement-highlights) .over-actions { margin-top: 10px; }

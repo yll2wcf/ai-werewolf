@@ -1,0 +1,21 @@
+.decision-panel { position: absolute; z-index: 12; bottom: 101px; left: 402px; right: 402px; padding: 15px 21px; --glass: #171a2aed; box-shadow: 0 10px 45px #030611ad; }
+.decision-panel header { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-bottom: 9px; }
+.decision-panel header small { color: #e3bd83; font-size: 15px; }
+.decision-panel header h2 { font-size: 31px; }
+.countdown { width: 51px; height: 51px; position: relative; color: #f5d390; flex: none; }
+.countdown svg { width: 100%; height: 100%; }
+.countdown span { position: absolute; inset: 0; display: grid; place-items: center; font: 26px var(--heading); }
+.decision-panel textarea { font-size: 19px; min-height: 85px; max-height: 165px; }
+.speech-input-row, .decision-actions, .witch-input { display: flex; align-items: center; justify-content: flex-end; gap: 10px; margin-top: 8px; font-size: 17px; }
+.speech-input-row > span { margin-right: auto; color: #c6af88; }
+.chat-target { display: flex; white-space: nowrap; align-items: center; color: #e4cfa6; gap: 7px; }
+.witch-input { justify-content: flex-start; margin-bottom: 9px; }
+.decision-targets { display: flex; flex-wrap: wrap; gap: 7px; }
+.target-button { display: grid; justify-items: center; min-width: 65px; padding: 4px 7px; border: 1px solid #b9935c91; border-radius: 4px; font: 16px var(--heading); background: #1b2032; }
+.target-button:hover, .target-button[aria-pressed="true"] { border-color: #ffdc91; background: #4a332d; }
+.target-button img { width: 40px; aspect-ratio: 1; object-fit: cover; border-radius: 50%; margin-bottom: 2px; }
+.decision-expired { display: flex; align-items: center; gap: 8px; color: #ed9d84; }
+.private-tools { position: absolute; z-index: 6; left: 46px; bottom: 44px; display: flex; gap: 6px; }
+.private-tools .button { font-size: 16px; }
+.private-role { width: 192px; margin: 0 auto 15px; }
+.private-info { display: grid; gap: 7px; }

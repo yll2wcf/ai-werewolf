@@ -1,0 +1,28 @@
+{
+  "name": "ai-werewolf",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI 狼人杀 · 月夜议会 —— 每个座位都可接入不同大模型的狼人杀对战与直播工具",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "setup": "bash tools/setup.sh",
+    "dev": "concurrently -k -n server,web -c magenta,cyan \"npm run dev -w @ww/server\" \"npm run dev -w @ww/web\"",
+    "build": "npm run build -w @ww/web",
+    "start": "npm run start -w @ww/server",
+    "test": "vitest run",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lan": "HOST=0.0.0.0 npm run start -w @ww/server"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "concurrently": "^9.1.0",
+    "playwright-core": "^1.65.0",
+    "tsx": "^4.23.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.0"
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "style": "Dark fairytale storybook illustration, hand-painted gouache with fine ink linework and visible paper grain, moonlit gothic mountain village mood, deep indigo and midnight-teal shadows contrasted with warm amber lantern glow, restrained gold accents, soft volumetric light, rich but readable detail, elegant and slightly eerie, cohesive game art set. Absolutely no text, no letters, no numbers, no watermark, no UI elements.",
+  "items": [
+    {
+      "id": "bg/night",
+      "size": "1536x1024",
+      "quality": "high",
+      "out": "bg/night.webp",
+      "w": 1920,
+      "prompt": "Wide establishing shot of a gothic mountain village square at deep night. Crooked half-timbered houses with a few glowing amber windows frame the left and right edges. A huge full moon hangs behind drifting clouds above a distant bell tower. Mist creeps over the cobblestones. Dark pine forest silhouettes on the far ridges with a few faint pairs of glowing eyes in the treeline. The central area of the image is an open, empty, darker cobblestone plaza with nothing in it (kept uncluttered and low-contrast so interface elements can sit on top). Subtle vignette."
+    },
+    {
+      "id": "bg/day",
+      "size": "1536x1024",
+      "quality": "high",
+      "out": "bg/day.webp",
+      "w": 1920,
+      "ref": "bg/night",
+      "prompt": "Repaint this exact same village square, same composition, same buildings and bell tower in the same positions, but at early dawn: the moon replaced by a pale golden sunrise breaking over the mountains, soft pink-gold sky, thin morning mist, warm light catching the rooftops, windows no longer lit, no glowing eyes in the forest. Calm but tense atmosphere. The central plaza stays open, empty and uncluttered. Slightly desaturated so interface elements stay readable."
+    },
+    {
+      "id": "bg/lobby",
+      "size": "1536x1024",
+      "quality": "high",
+      "out": "bg/lobby.webp",
+      "w": 1920,
+      "prompt": "Dramatic key art: on the right side, the black silhouette of a great wolf howling on a jagged cliff in front of an enormous luminous full moon. Far below in the valley, a tiny lantern-lit village with a bell tower, wrapped in mist. Drifting clouds, a few stars, embers floating upward. The left half of the image is darker, calmer night sky and mountain shapes with low detail (reserved for a title). Cinematic, epic, mysterious."
+    },
+    {
+      "id": "roles/werewolf",
+      "size": "1024x1536",
+      "quality": "high",
+      "out": "roles/werewolf.webp",
+      "w": 768,
+      "prompt": "Vertical tarot-style character card illustration filling the whole frame, with an ornate thin gold filigree border. A menacing werewolf with glowing crimson eyes and bared fangs emerging from forest shadows beneath a blood-red moon, claws raised, fur bristling. Dark red and black palette with gold accents."
+    },
+    {
+      "id": "roles/villager",
+      "size": "1024x1536",
+      "quality": "high",
+      "out": "roles/villager.webp",
+      "w": 768,
+      "prompt": "Vertical tarot-style character card illustration filling the whole frame, with an ornate thin gold filigree border. A humble young villager in simple wool clothes holding up a small lantern in the dark village street, anxious but determined expression, warm lantern light on the face. Slate blue and warm amber palette."
+    },
+    {
+      "id": "roles/seer",
+      "size": "1024x1536",
+      "quality": "high",
+      "out": "roles/seer.webp",
+      "w": 768,
+      "prompt": "Vertical tarot-style character card illustration filling the whole frame, with an ornate thin gold filigree border. A mysterious seer in a star-patterned hooded cloak, eyes glowing pale blue, hands cradling a luminous crystal orb in which a faint wolf shadow can be seen, constellations swirling behind. Sapphire blue and silver palette."
+    },
+    {
+      "id": "roles/witch",
+      "size": "1024x1536",
+      "quality": "high",
+      "out": "roles/witch.webp",
+      "w": 768,
+      "prompt": "Vertical tarot-style character card illustration filling the whole frame, with an ornate thin gold filigree border. An enigmatic witch in a wide-brimmed hat holding two potion vials, one glowing emerald green in her raised hand and one glowing violet in the other, a softly bubbling cauldron below, dried herbs hanging around. Purple and emerald palette."
+    },
+    {
+      "id": "roles/hunter",
+      "size": "1024x1536",
+      "quality": "high",
+      "out": "roles/hunter.webp",
+      "w": 768,
+      "prompt": "Vertical tarot-style character card illustration filling the whole frame, with an ornate thin gold filigree border. A rugged hunter in a fur-trimmed cloak with an old long-barreled flintlock rifle resting on the shoulder, steady fierce gaze, a hawk perched nearby, snowy pines behind. Burnt orange and dark brown palette."
+    },
+    {
+      "id": "roles/guard",
+      "size": "1024x1536",
+      "quality": "high",
+      "out": "roles/guard.webp",
+      "w": 768,
+      "prompt": "Vertical tarot-style character card illustration filling the whole frame, with an ornate thin gold filigree border. A stalwart night guardian in weathered armor planting a great shield before him, the shield glowing with a teal protective rune, a village gate and torchlight behind. Teal and steel palette."
+    },
+    {
+      "id": "roles/idiot",
+      "size": "1024x1536",
+      "quality": "high",
+      "out": "roles/idiot.webp",
+      "w": 768,
+      "prompt": "Vertical tarot-style character card illustration filling the whole frame, with an ornate thin gold filigree border. A lovable village fool in patched motley clothes and a floppy cap with a bell, wide innocent goofy grin, holding a paper pinwheel, butterflies around, charming rather than scary. Warm yellow and soft patchwork colors."
+    },
+    {
+      "id": "roles/back",
+      "size": "1024x1536",
+      "quality": "high",
+      "out": "roles/back.webp",
+      "w": 768,
+      "prompt": "Vertical ornate playing-card back design filling the whole frame: a perfectly symmetrical emblem of a crescent moon embracing a stylized wolf head in antique gold on deep indigo, surrounded by intricate gold filigree, small stars and thorny vines, thin gold border. Flat, decorative, symmetrical."
+    },
+    {
+      "id": "ui/emblem",
+      "size": "1024x1024",
+      "quality": "high",
+      "out": "ui/emblem.png",
+      "w": 512,
+      "transparent": true,
+      "nostyle": true,
+      "prompt": "A single game logo emblem, centered, isolated on a fully transparent background: a stylized howling wolf head inside a crescent moon, antique polished gold with subtle engraved linework and a soft glow, symmetrical ornate medallion feel. No text, no letters, no background scenery."
+    },
+    {
+      "id": "avatars/judge",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/judge.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered: a wise old owl dressed as a night court judge with a small white collar and dark robe, holding a tiny wooden gavel, calm all-knowing eyes, moonlit. Dark muted indigo vignette background."
+    },
+    {
+      "id": "avatars/commentator",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/commentator.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered: a clever raven dressed as a travelling storyteller and commentator, glossy blue-black feathers, bright amber eyes with a knowing amused look, beak slightly open as if mid-sentence, deep teal velvet cloak with a small gold crescent brooch, a wide-brimmed bard's hat with one feather, moonlit. Dark muted indigo vignette background."
+    },
+    {
+      "id": "avatars/traveler",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/traveler.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered: a mysterious traveler whose face is half hidden under a deep hood, only a confident smile visible, a worn travel cloak with a silver clasp. Dark muted indigo vignette background."
+    },
+    {
+      "id": "avatars/laochen",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/laochen.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered, East Asian features: an elderly village chief with a neat grey beard and wise calm eyes, dark green coat with a gold chain of office. Dark muted vignette background with a hint of antique gold."
+    },
+    {
+      "id": "avatars/xiaoman",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/xiaoman.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered, East Asian features: a cheerful young baker girl with auburn braids, a smudge of flour on her cheek, orange apron, bright open smile. Dark muted vignette background with a hint of warm orange."
+    },
+    {
+      "id": "avatars/azhe",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/azhe.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered, East Asian features: a calm young scholar with round glasses and neat dark hair, blue scarf, holding a closed book against his chest, thoughtful analytical look. Dark muted vignette background with a hint of blue."
+    },
+    {
+      "id": "avatars/cuihua",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/cuihua.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered, East Asian features: a bold tavern landlady in her thirties with a confident teasing grin, red headscarf, modest high-collared linen blouse fully covering the chest and shoulders under a dark red apron, rolled-up sleeves, one eyebrow raised, holding a wooden tankard. Dark muted vignette background with a hint of red."
+    },
+    {
+      "id": "avatars/yunzhou",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/yunzhou.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered, East Asian features: a gentle young bard with long hair tied back, teal cloak, the neck of a small lute visible over his shoulder, soft knowing smile. Dark muted vignette background with a hint of teal."
+    },
+    {
+      "id": "avatars/qinniang",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/qinniang.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered, East Asian features: a sturdy middle-aged herbalist woman, kind but stern face, green shawl, a bundle of dried herbs tucked in her belt, hair in a practical bun. Dark muted vignette background with a hint of green."
+    },
+    {
+      "id": "avatars/ayu",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/ayu.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered, East Asian features: a hot-blooded teenage hunter boy with messy hair, a small bandage across his nose, fur-collared vest, yellow scarf, fierce eager grin. Dark muted vignette background with a hint of yellow."
+    },
+    {
+      "id": "avatars/xiaoyi",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/xiaoyi.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered, East Asian features: a playful astrologer girl in a purple star-patterned hood, mischievous smile, a star-shaped hairpin, one finger raised as if sharing a secret. Dark muted vignette background with a hint of violet."
+    },
+    {
+      "id": "avatars/shenmo",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/shenmo.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered, East Asian features: a stern, gaunt chapel steward in a high-collared grey-black robe with a small silver brooch, sharp judging eyes, hair combed back precisely. Dark muted vignette background with a hint of cold grey."
+    },
+    {
+      "id": "avatars/xiaochen",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/xiaochen.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered, East Asian features: a gentle seamstress with her hair in a low bun, soft pink shawl, a measuring tape draped around her neck, quiet attentive expression. Dark muted vignette background with a hint of rose."
+    },
+    {
+      "id": "avatars/laok",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/laok.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered, East Asian features: a sly middle-aged gambler with a thin mustache, wide-brimmed hat with a playing card tucked in the band, a gold-toothed crooked grin. Dark muted vignette background with a hint of mustard gold."
+    },
+    {
+      "id": "avatars/xiaoyu",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/xiaoyu.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered, East Asian features: a proud young noble lady with elegant curls, pale blue dress with lace collar, a folded lace fan near her chin, haughty sideways glance. Dark muted vignette background with a hint of pale blue."
+    },
+    {
+      "id": "avatars/mofei",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/mofei.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered, East Asian features: a gaunt gravekeeper in a hooded dark cloak, sunken tired eyes, holding a small dim lantern near his face, faint dry smile. Dark muted vignette background with a hint of ashen grey."
+    },
+    {
+      "id": "avatars/alan",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/alan.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered, East Asian features: an innocent shepherd girl in a straw hat and pale yellow dress, hugging a small white lamb, wide trusting eyes and a shy smile. Dark muted vignette background with a hint of soft yellow."
+    },
+    {
+      "id": "avatars/shitou",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/shitou.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered, East Asian features: a big burly woodcutter with a thick beard and honest simple face, brown tunic, an axe handle resting on his shoulder. Dark muted vignette background with a hint of rust brown."
+    },
+    {
+      "id": "avatars/baizhi",
+      "size": "1024x1024",
+      "quality": "medium",
+      "out": "avatars/baizhi.webp",
+      "w": 512,
+      "prompt": "Bust portrait, centered, East Asian features: a cool composed woman doctor with short dark hair, mint-teal coat, a leather medical satchel strap across her shoulder, sharp diagnosing gaze. Dark muted vignette background with a hint of mint."
+    }
+  ]
+}
